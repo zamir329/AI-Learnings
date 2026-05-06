@@ -1,0 +1,16 @@
+{
+"chat.agentFilesLocations": {
+    ".github/agents": true,
+    ".claude/agents": true,
+    "~/.copilot/agents": true,
+    ".daksh/prompts": true,
+    ".daksh/prompts/10-vision": true,
+    ".daksh/prompts/20-business": true,
+    ".daksh/prompts/30-roadmap": true,
+    ".daksh/prompts/40-module": true,
+    ".daksh/prompts/50-implementation": true
+  },
+  
+  "python.terminal.useEnvFile": true,
+  "python.envFile": "${workspaceFolder}/.env"
+}

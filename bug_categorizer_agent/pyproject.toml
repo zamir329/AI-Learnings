@@ -1,0 +1,10 @@
+[project]
+name = "bug-intelligence-agent"
+version = "0.1.0"
+description = "Agent to categorize and clarify bug types based on business requirements and product/functional specs."
+requires-python = ">=3.11"
+dependencies = [
+    "pandas",
+    "openpyxl",
+    "markdown",
+]

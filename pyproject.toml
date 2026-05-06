@@ -1,0 +1,20 @@
+[project]
+name = "code-review-agent"
+version = "0.1.0"
+description = "AI-powered code review agent: requirements compliance + code quality, with RAG, MCP, and a FastHTML UI"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "chromadb>=1.5.8",
+    "daksh>=0.7.0",
+    "fastmcp>=3.2.4",
+    "jira>=3.10.5",
+    "logfire>=4.32.1",
+    "pydantic-ai>=1.84.1",
+    "pypdf>=6.10.2",
+    "python-docx>=1.2.0",
+    "python-dotenv>=1.2.2",
+    "python-fasthtml>=0.13.3",
+    "requests>=2.33.1",
+    "sentence-transformers>=5.4.1",
+]
